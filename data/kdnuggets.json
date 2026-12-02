@@ -1,5 +1,59 @@
 [
   {
+    "title": "Frameworks That Will Define Agentic AI Development in 2027",
+    "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+    "date": "01/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-frameworks-define-agentic-ai-development-2027-feature.png"
+  },
+  {
+    "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+    "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+    "date": "01/12/2026",
+    "tags": [
+      "Data Engineering"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png"
+  },
+  {
+    "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
+    "link": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
+    "date": "01/12/2026",
+    "tags": [
+      "Career Advice"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-free-zoomcamps-from-data-pipelines-to-ai-agents-feature.png"
+  },
+  {
+    "title": "7 Best Rust Packages for Building AI Agents in 2026",
+    "link": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
+    "date": "01/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-best-rust-packages-for-building-ai-agents-in-2026-feature.webp"
+  },
+  {
+    "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
+    "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
+    "date": "30/11/2026",
+    "tags": [
+      "Career Advice"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-roadmap-becoming-data-scientist-2026-feature.png"
+  },
+  {
+    "title": "5 Useful Python Scripts for Building Your First AI Agent",
+    "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
+    "date": "30/11/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-useful-python-scripts-ai-agents.png"
+  },
+  {
     "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
     "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
     "date": "27/11/2026",
@@ -25,58 +79,5 @@
       "Career Advice"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work-feature.webp"
-  },
-  {
-    "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
-    "link": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots",
-    "date": "26/11/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_top_5_opensource_alternatives_openai_dots_1.png"
-  },
-  {
-    "title": "Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents",
-    "link": "https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents",
-    "date": "25/11/2026",
-    "tags": [
-      "Products and Services",
-      "Partners"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/Bitrix24_Alaio_Vibecode_Article_Banner.png"
-  },
-  {
-    "title": "Why Data Job Candidates Freeze on Questions They Already Know",
-    "link": "https://www.kdnuggets.com/why-data-job-candidates-freeze-on-questions-they-already-know",
-    "date": "25/11/2026",
-    "tags": [
-      "Career Advice"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-why-data-job-candidates-freeze-on-questions-they-already-know-feature.webp"
-  },
-  {
-    "title": "The Roadmap to Becoming an AI Security Engineer in 2027",
-    "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-an-ai-security-engineer-in-2026",
-    "date": "25/11/2026",
-    "tags": [],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-the-roadmap-to-becoming-an-ai-security-engineer-in-2026-feature.webp"
-  },
-  {
-    "title": "How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio",
-    "link": "https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio",
-    "date": "24/11/2026",
-    "tags": [
-      "Language Models"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_run_inkling_2_mini_locally_rtx_3090_unsloth_studio_3.png"
-  },
-  {
-    "title": "From Messy to Clean: Taming Real-World CSV Files with pandas read_csv()",
-    "link": "https://www.kdnuggets.com/from-messy-to-clean-taming-real-world-csv-files-with-pandas-read_csv",
-    "date": "24/11/2026",
-    "tags": [
-      "Data Science"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-from-messy-to-clean-taming-real-world-csv-files-with-pandas-read-csv-photo-feature.png"
   }
 ]
