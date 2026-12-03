@@ -1,5 +1,21 @@
 [
   {
+    "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+    "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+    "date": "02/12/2026",
+    "tags": [],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-a-guide-to-conformal-prediction-feature.webp"
+  },
+  {
+    "title": "10 GitHub Repositories to Master SQL for Data Science",
+    "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+    "date": "02/12/2026",
+    "tags": [
+      "SQL"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp"
+  },
+  {
     "title": "Frameworks That Will Define Agentic AI Development in 2027",
     "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
     "date": "01/12/2026",
@@ -61,23 +77,5 @@
       "Language Models"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-blending-unsupervised-clustering-tasks-with-scikit-llm-feature.webp"
-  },
-  {
-    "title": "10 GitHub Repositories to Master AI Decision Models",
-    "link": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
-    "date": "27/11/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_10_github_repositories_master_ai_decision_models_1.png"
-  },
-  {
-    "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
-    "link": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
-    "date": "26/11/2026",
-    "tags": [
-      "Career Advice"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work-feature.webp"
   }
 ]
