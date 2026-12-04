@@ -1,5 +1,23 @@
 [
   {
+    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+    "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+    "date": "03/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_meet_laya_fast_opensource_typesafe_jev_alternative_runs_without_gpu_1.png"
+  },
+  {
+    "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+    "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+    "date": "03/12/2026",
+    "tags": [
+      "Programming"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
+  },
+  {
     "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
     "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
     "date": "02/12/2026",
@@ -59,23 +77,5 @@
       "Career Advice"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-roadmap-becoming-data-scientist-2026-feature.png"
-  },
-  {
-    "title": "5 Useful Python Scripts for Building Your First AI Agent",
-    "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
-    "date": "30/11/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-useful-python-scripts-ai-agents.png"
-  },
-  {
-    "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-    "link": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-    "date": "27/11/2026",
-    "tags": [
-      "Language Models"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-blending-unsupervised-clustering-tasks-with-scikit-llm-feature.webp"
   }
 ]
