@@ -1,5 +1,23 @@
 [
   {
+    "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+    "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+    "date": "04/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_forget_llms_nextconcept_modeling_could_change_ai_forever_3.png"
+  },
+  {
+    "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+    "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+    "date": "04/12/2026",
+    "tags": [
+      "Python"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-useful-python-scripts-to-automate-your-local-llm-workflows-feature.webp"
+  },
+  {
     "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
     "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
     "date": "03/12/2026",
@@ -59,23 +77,5 @@
       "Career Advice"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-free-zoomcamps-from-data-pipelines-to-ai-agents-feature.png"
-  },
-  {
-    "title": "7 Best Rust Packages for Building AI Agents in 2026",
-    "link": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
-    "date": "01/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-best-rust-packages-for-building-ai-agents-in-2026-feature.webp"
-  },
-  {
-    "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
-    "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
-    "date": "30/11/2026",
-    "tags": [
-      "Career Advice"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-roadmap-becoming-data-scientist-2026-feature.png"
   }
 ]
