@@ -1,5 +1,14 @@
 [
   {
+    "title": "12 Python Libraries You Need to Try by Year End",
+    "link": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+    "date": "05/12/2026",
+    "tags": [
+      "Python"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-12-Python-Libraries-You-Need-to-Try-By-Year-End.png"
+  },
+  {
     "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
     "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
     "date": "04/12/2026",
@@ -68,14 +77,5 @@
       "Data Engineering"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png"
-  },
-  {
-    "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-    "link": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-    "date": "01/12/2026",
-    "tags": [
-      "Career Advice"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-free-zoomcamps-from-data-pipelines-to-ai-agents-feature.png"
   }
 ]
