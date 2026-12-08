@@ -1,5 +1,23 @@
 [
   {
+    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+    "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+    "date": "07/12/2026",
+    "tags": [
+      "Python"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_scrape_images_pdfs_videos_python_2_lines_2.png"
+  },
+  {
+    "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+    "link": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
+    "date": "07/12/2026",
+    "tags": [
+      "Data Engineering"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines-feature.png"
+  },
+  {
     "title": "12 Python Libraries You Need to Try by Year End",
     "link": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
     "date": "05/12/2026",
@@ -59,23 +77,5 @@
       "SQL"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp"
-  },
-  {
-    "title": "Frameworks That Will Define Agentic AI Development in 2027",
-    "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-    "date": "01/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-frameworks-define-agentic-ai-development-2027-feature.png"
-  },
-  {
-    "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-    "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-    "date": "01/12/2026",
-    "tags": [
-      "Data Engineering"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png"
   }
 ]
