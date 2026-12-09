@@ -1,5 +1,23 @@
 [
   {
+    "title": "Running a Sandboxed Coding Agent: A Practical Guide",
+    "link": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
+    "date": "09/12/2026",
+    "tags": [
+      "Python"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-running-sandboxed-coding-agent-practical-guide-feature.png"
+  },
+  {
+    "title": "5 Science Projects You Can Run with AI Agents",
+    "link": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
+    "date": "09/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Science-Projects-You-Can-Run-with-AI-Agents-scaled.png"
+  },
+  {
     "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
     "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
     "date": "08/12/2026",
@@ -61,23 +79,5 @@
       "Python"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-useful-python-scripts-to-automate-your-local-llm-workflows-feature.webp"
-  },
-  {
-    "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-    "link": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-    "date": "03/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_meet_laya_fast_opensource_typesafe_jev_alternative_runs_without_gpu_1.png"
-  },
-  {
-    "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-    "link": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-    "date": "03/12/2026",
-    "tags": [
-      "Programming"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
   }
 ]
