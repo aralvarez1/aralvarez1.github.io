@@ -1,5 +1,23 @@
 [
   {
+    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+    "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+    "date": "08/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_getting_started_gemini_4_carbon_api_practical_python_tutorial_1.png"
+  },
+  {
+    "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+    "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+    "date": "08/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn_bala_llm_tool_calling_python_scripts.png"
+  },
+  {
     "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
     "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
     "date": "07/12/2026",
@@ -61,21 +79,5 @@
       "Programming"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-ai-devtools-youll-wish-you-discovered-earlier-feature.webp"
-  },
-  {
-    "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
-    "link": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
-    "date": "02/12/2026",
-    "tags": [],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-a-guide-to-conformal-prediction-feature.webp"
-  },
-  {
-    "title": "10 GitHub Repositories to Master SQL for Data Science",
-    "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-    "date": "02/12/2026",
-    "tags": [
-      "SQL"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp"
   }
 ]
