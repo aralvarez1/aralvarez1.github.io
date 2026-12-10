@@ -1,5 +1,14 @@
 [
   {
+    "title": "7 Real-Time AI Models for Natural Voice Conversations",
+    "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+    "date": "10/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_realtime_ai_models_natural_voice_conversations_1.png"
+  },
+  {
     "title": "Running a Sandboxed Coding Agent: A Practical Guide",
     "link": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
     "date": "09/12/2026",
@@ -70,14 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_forget_llms_nextconcept_modeling_could_change_ai_forever_3.png"
-  },
-  {
-    "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-    "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-    "date": "04/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-useful-python-scripts-to-automate-your-local-llm-workflows-feature.webp"
   }
 ]
