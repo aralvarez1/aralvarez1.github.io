@@ -1,5 +1,14 @@
 [
   {
+    "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+    "link": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+    "date": "10/12/2026",
+    "tags": [
+      "Language Models"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-which-small-local-llm-is-best-for-text-classification-feature.webp"
+  },
+  {
     "title": "7 Real-Time AI Models for Natural Voice Conversations",
     "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
     "date": "10/12/2026",
@@ -70,14 +79,5 @@
       "Python"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-12-Python-Libraries-You-Need-to-Try-By-Year-End.png"
-  },
-  {
-    "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-    "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-    "date": "04/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_forget_llms_nextconcept_modeling_could_change_ai_forever_3.png"
   }
 ]
