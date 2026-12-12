@@ -1,5 +1,23 @@
 [
   {
+    "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+    "link": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+    "date": "11/12/2026",
+    "tags": [
+      "Career Advice"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Can-AI-Pass-a-Data-Science-Interview-but-Fail-the-Actual-Job-1.png"
+  },
+  {
+    "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+    "link": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+    "date": "11/12/2026",
+    "tags": [
+      "Language Models"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_see_inside_llm_visualize_mixtureofexperts_routing_python_8.png"
+  },
+  {
     "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
     "link": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
     "date": "10/12/2026",
@@ -61,23 +79,5 @@
       "Python"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_scrape_images_pdfs_videos_python_2_lines_2.png"
-  },
-  {
-    "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
-    "link": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
-    "date": "07/12/2026",
-    "tags": [
-      "Data Engineering"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines-feature.png"
-  },
-  {
-    "title": "12 Python Libraries You Need to Try by Year End",
-    "link": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-    "date": "05/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-12-Python-Libraries-You-Need-to-Try-By-Year-End.png"
   }
 ]
