@@ -1,5 +1,14 @@
 [
   {
+    "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
+    "link": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
+    "date": "12/12/2026",
+    "tags": [
+      "Programming"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-skills-plugins-and-mcp-servers-to-supercharge-claude-code-feature.webp"
+  },
+  {
     "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
     "link": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
     "date": "11/12/2026",
@@ -70,14 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn_bala_llm_tool_calling_python_scripts.png"
-  },
-  {
-    "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-    "link": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-    "date": "07/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_scrape_images_pdfs_videos_python_2_lines_2.png"
   }
 ]
