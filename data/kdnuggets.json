@@ -1,5 +1,23 @@
 [
   {
+    "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+    "link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+    "date": "14/12/2026",
+    "tags": [
+      "Programming"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code-feature.png"
+  },
+  {
+    "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+    "link": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+    "date": "14/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Self-Hosted-AI-Agents-You-Can-Run-on-Free-Tiers-scaled.png"
+  },
+  {
     "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
     "link": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
     "date": "12/12/2026",
@@ -61,23 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Science-Projects-You-Can-Run-with-AI-Agents-scaled.png"
-  },
-  {
-    "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-    "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-    "date": "08/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_getting_started_gemini_4_carbon_api_practical_python_tutorial_1.png"
-  },
-  {
-    "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-    "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-    "date": "08/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn_bala_llm_tool_calling_python_scripts.png"
   }
 ]
