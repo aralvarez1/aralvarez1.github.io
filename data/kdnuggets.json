@@ -1,5 +1,23 @@
 [
   {
+    "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+    "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+    "date": "15/12/2026",
+    "tags": [
+      "Python"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-1-beyond-none-sentinel-values-1200x600-1.png"
+  },
+  {
+    "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+    "link": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+    "date": "15/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_agents_break_bitcoin_cryptography_handson_experiment_2.png"
+  },
+  {
     "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
     "link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
     "date": "14/12/2026",
@@ -61,23 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_realtime_ai_models_natural_voice_conversations_1.png"
-  },
-  {
-    "title": "Running a Sandboxed Coding Agent: A Practical Guide",
-    "link": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-    "date": "09/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-running-sandboxed-coding-agent-practical-guide-feature.png"
-  },
-  {
-    "title": "5 Science Projects You Can Run with AI Agents",
-    "link": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
-    "date": "09/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Science-Projects-You-Can-Run-with-AI-Agents-scaled.png"
   }
 ]
