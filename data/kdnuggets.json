@@ -1,5 +1,23 @@
 [
   {
+    "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+    "link": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+    "date": "16/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models-photo-feature.png"
+  },
+  {
+    "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+    "link": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+    "date": "16/12/2026",
+    "tags": [
+      "Data Science"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-7-Statistical-Concepts-Data-Scientists-Still-Get-Wrong-And-How-to-Fix-Them.png"
+  },
+  {
     "title": "Beyond None: Using Sentinel Values in Python the Right Way",
     "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
     "date": "15/12/2026",
@@ -61,23 +79,5 @@
       "Language Models"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_see_inside_llm_visualize_mixtureofexperts_routing_python_8.png"
-  },
-  {
-    "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-    "link": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-    "date": "10/12/2026",
-    "tags": [
-      "Language Models"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-which-small-local-llm-is-best-for-text-classification-feature.webp"
-  },
-  {
-    "title": "7 Real-Time AI Models for Natural Voice Conversations",
-    "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
-    "date": "10/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_realtime_ai_models_natural_voice_conversations_1.png"
   }
 ]
