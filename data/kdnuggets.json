@@ -1,5 +1,14 @@
 [
   {
+    "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+    "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+    "date": "19/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png"
+  },
+  {
     "title": "The Data Scientist Who Never Built a Model",
     "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
     "date": "18/12/2026",
@@ -70,14 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_agents_break_bitcoin_cryptography_handson_experiment_2.png"
-  },
-  {
-    "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-    "link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
-    "date": "14/12/2026",
-    "tags": [
-      "Programming"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code-feature.png"
   }
 ]
