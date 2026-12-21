@@ -1,5 +1,14 @@
 [
   {
+    "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+    "link": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+    "date": "21/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-state-agentic-ai-2027-headed-overhyped-feature.png"
+  },
+  {
     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
     "date": "19/12/2026",
@@ -70,14 +79,5 @@
       "Python"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-1-beyond-none-sentinel-values-1200x600-1.png"
-  },
-  {
-    "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
-    "link": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
-    "date": "15/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_agents_break_bitcoin_cryptography_handson_experiment_2.png"
   }
 ]
