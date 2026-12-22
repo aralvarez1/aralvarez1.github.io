@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+    "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+    "date": "21/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png"
+  },
+  {
     "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
     "link": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
     "date": "21/12/2026",
@@ -70,14 +79,5 @@
       "Data Science"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-7-Statistical-Concepts-Data-Scientists-Still-Get-Wrong-And-How-to-Fix-Them.png"
-  },
-  {
-    "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-    "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-    "date": "15/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-1-beyond-none-sentinel-values-1200x600-1.png"
   }
 ]
