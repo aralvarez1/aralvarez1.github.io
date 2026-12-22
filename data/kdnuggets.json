@@ -1,5 +1,14 @@
 [
   {
+    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+    "link": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+    "date": "22/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_free_courses_learn_ai_engineering_holiday_break_1.png"
+  },
+  {
     "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
     "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
     "date": "21/12/2026",
@@ -70,14 +79,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kd-why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models-photo-feature.png"
-  },
-  {
-    "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
-    "link": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
-    "date": "16/12/2026",
-    "tags": [
-      "Data Science"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-7-Statistical-Concepts-Data-Scientists-Still-Get-Wrong-And-How-to-Fix-Them.png"
   }
 ]
