@@ -1,5 +1,14 @@
 [
   {
+    "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+    "link": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+    "date": "23/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_team_behind_n8n_released_opensource_ai_agent_computer_1.png"
+  },
+  {
     "title": "Top 6 Python Libraries for Structured LLM Outputs",
     "link": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
     "date": "23/12/2026",
@@ -67,14 +76,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png"
-  },
-  {
-    "title": "The Data Scientist Who Never Built a Model",
-    "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-    "date": "18/12/2026",
-    "tags": [
-      "Data Science"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Data-Scientist-Who-Never-Built-a-Model-1.png"
   }
 ]
