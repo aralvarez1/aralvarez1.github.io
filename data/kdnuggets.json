@@ -1,5 +1,14 @@
 [
   {
+    "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+    "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+    "date": "28/12/2026",
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Open-Source-AI-Monitoring-Tools.png"
+  },
+  {
     "title": "12 New Python Libraries You Need to Try in 2027",
     "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
     "date": "26/12/2026",
@@ -67,14 +76,5 @@
       "Artificial Intelligence"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_free_courses_learn_ai_engineering_holiday_break_1.png"
-  },
-  {
-    "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-    "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-    "date": "21/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png"
   }
 ]
