@@ -1,5 +1,14 @@
 [
   {
+    "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
+    "link": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
+    "date": "29/12/2026",
+    "tags": [
+      "News"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_10_github_repositories_defined_2026_and_still_worth_starring_1.png"
+  },
+  {
     "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
     "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
     "date": "28/12/2026",
@@ -67,14 +76,5 @@
       "Python"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-2-concurrency-io-bound-1200x600-1.png"
-  },
-  {
-    "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-    "link": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
-    "date": "22/12/2026",
-    "tags": [
-      "Artificial Intelligence"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_free_courses_learn_ai_engineering_holiday_break_1.png"
   }
 ]
