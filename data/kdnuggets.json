@@ -1,5 +1,12 @@
 [
   {
+    "title": "The 2027 Tech Stack for Vibe Coding",
+    "link": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+    "date": "30/12/2026",
+    "tags": [],
+    "image": ""
+  },
+  {
     "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
     "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
     "date": "30/12/2026",
@@ -66,15 +73,5 @@
     "date": "22/12/2026",
     "tags": [],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-ai-for-business-automation-how-to-build-and-run-a-company-with-ai-agents-tools-and-real-examples-01.png"
-  },
-  {
-    "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-    "link": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-    "date": "22/12/2026",
-    "tags": [
-      "Products and Services",
-      "Partners"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/flyd-F7aZ8G7gGBQ-unsplash.png"
   }
 ]
