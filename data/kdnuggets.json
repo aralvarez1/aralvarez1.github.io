@@ -1,9 +1,20 @@
 [
   {
+    "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+    "link": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+    "date": "30/12/2026",
+    "tags": [
+      "Data Science"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-prompt-engineering-techniques-data-scientists-feature.png"
+  },
+  {
     "title": "The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)",
     "link": "https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring",
     "date": "29/12/2026",
-    "tags": [],
+    "tags": [
+      "News"
+    ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/awan_10_github_repositories_defined_2026_and_still_worth_starring_1.png"
   },
   {
@@ -65,14 +76,5 @@
       "Partners"
     ],
     "image": "https://www.kdnuggets.com/wp-content/uploads/flyd-F7aZ8G7gGBQ-unsplash.png"
-  },
-  {
-    "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-    "link": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-    "date": "22/12/2026",
-    "tags": [
-      "Python"
-    ],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-2-concurrency-io-bound-1200x600-1.png"
   }
 ]
