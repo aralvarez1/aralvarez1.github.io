@@ -1,5 +1,14 @@
 [
   {
+    "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+    "link": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+    "date": "31/12/2026",
+    "tags": [
+      "News"
+    ],
+    "image": "https://www.kdnuggets.com/wp-content/uploads/kd-claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026-photo-1200x600-feature-2.png"
+  },
+  {
     "title": "The 2027 Tech Stack for Vibe Coding",
     "link": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
     "date": "30/12/2026",
@@ -66,12 +75,5 @@
     "date": "23/12/2026",
     "tags": [],
     "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-python-structured-llm-output-libraries.webp"
-  },
-  {
-    "title": "AI for Business Automation: Build and Run a Company With AI Agents",
-    "link": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-    "date": "22/12/2026",
-    "tags": [],
-    "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-ai-for-business-automation-how-to-build-and-run-a-company-with-ai-agents-tools-and-real-examples-01.png"
   }
 ]
